@@ -21,7 +21,7 @@ $ traceroute core-network-engineer
 traceroute to core-network-engineer (10.0.0.1), 30 hops max, 60 byte packets
  1  final-year.swe-student (192.168.1.1)  0.412 ms  0.388 ms  0.401 ms
  2  react.node.postgres.docker (172.16.0.1)  3.870 ms  3.912 ms  3.855 ms
- 3  telecomempire.game (172.16.3.7)  8.214 ms  8.190 ms  8.301 ms
+ 3  lastmile.game (172.16.3.7)  8.214 ms  8.190 ms  8.301 ms
  4  cnf-onboarding.vodafone (10.20.4.1)  12.906 ms  13.011 ms  12.877 ms
  5  ccna.aws.in-progress (10.20.5.1)  21.337 ms *  22.104 ms
  6  * * *
@@ -30,7 +30,7 @@ traceroute to core-network-engineer (10.0.0.1), 30 hops max, 60 byte packets
 ### Projects
 
 - **CNF Onboarding Platform** (private): web app for tracking CNF onboarding, built for Vodafone. React, TypeScript.
-- **[TelecomEmpire](https://github.com/Dgkann/TelecomEmpire)**: telecom tycoon game. React, TypeScript.
+- **[Last Mile](https://github.com/Dgkann/LastMile)**: telecom tycoon game. React, TypeScript.
 - **[GroundControl](https://github.com/ORAO-AVIATION-IUS/GroundControl)**: drone ground control station for ORAO Aviation, with MAVLink telemetry. C++, Qt/QML.
 - **[Aktour ViaBalkan](https://github.com/XFGQ/Aktourbosna-Management-System)**: tour management system for a travel company in Bosnia. Spring Boot, JavaFX.
 - **[AI-OS Scheduler](https://github.com/XFGQ/AI-Driven-Energy-Efficient-Scheduler-for-Heterogeneous-P-E-Core-Architectures)**: AI model that picks P-cores or E-cores to save energy. Python, TensorFlow.
